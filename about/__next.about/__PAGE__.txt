@@ -1,0 +1,32 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/3qfy96eoyh-ek.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+b:"/_next/static/chunks/3zt_16xndew4w.js"
+c:I[22016,["$2","$b"],""]
+11:"ViewportBoundary"
+12:I[97367,["$2"],"$11"]
+13:"MetadataBoundary"
+14:I[97367,["$2"],"$13"]
+15:"$Sreact.suspense"
+16:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/3rtpqhf5_hdaq.css","style"]
+6:X
+9:X
+9:C
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"relative min-h-screen bg-zinc-950 px-6 text-white","children":[["$","div",null,{"className":"pointer-events-none absolute inset-0 z-0 overflow-hidden","children":[["$","video",null,{"autoPlay":true,"muted":true,"loop":true,"playsInline":true,"preload":"metadata","poster":"/wallpapers/about/background.jpg","className":"h-full w-full object-cover","aria-hidden":"true","children":["$","source",null,{"src":"/wallpapers/about/background.mp4","type":"video/mp4"}]}],["$","div",null,{"className":"absolute inset-0 bg-black/30"}]]}],["$","div",null,{"className":"relative z-10 mx-auto max-w-5xl px-6","children":[["$","header",null,{"className":"flex items-center justify-between border-b border-zinc-800 py-6","children":[["$","$Lc",null,{"href":"/","className":"text-xl font-bold tracking-tight","children":[["$","span",null,{"className":"text-pink-200 block mb-4","children":"YuumaKobayashi's Website"}],["$","span",null,{"className":"text-pink-200 block","children":"小林悠真のウェブサイト"}]]}],["$","nav",null,{"className":"flex gap-6 text-base text-black","children":[["$","$Lc",null,{"href":"/","className":"hover:text-pink-300","children":"Home"}],["$","$Lc",null,{"href":"/projects","className":"hover:text-pink-300","children":"Projects"}],["$","$Lc",null,{"href":"/blog","className":"hover:text-pink-300","children":"Blog"}],["$","$Lc",null,{"href":"/link","className":"hover:text-pink-300","children":"Link"}],["$","$Lc",null,{"href":"/about","className":"text-pink-300","children":"About"}]]}]]}],["$","section",null,{"className":"pb-14 pt-16 md:pt-20","children":[["$","p",null,{"className":"mb-4 text-sm tracking-widest text-pink-300","children":["MY PERSONAL INFORMATION",["$","br",null,{}],"個人情報"]}],["$","p",null,{"className":"intro-japanese mt-6 max-w-2xl text-lg leading-8 text-black","children":["我是小林悠真,浙江大学能源与环境系统工程专业本科生",["$","br",null,{}],["$","span",null,{"className":"block text-sm","children":"其实还辅修了信息工程和竺可桢学院的辅修班"}],"但我对能源完全没兴趣,专业课几乎只认真学了可能有用的低温电子学和CAD制图",["$","br",null,{}],"我目前只对计算机有兴趣,因此正在转向计算机方向,学习ai后端开发与量化交易",["$","br",null,{}],"但其实这些知识还比较零散",["$","br",null,{}],"这些项目都是我自己手搓的,有拙劣的ai使用痕迹",["$","br",null,{}],"我常用python、cpp,为了前端开发学了前端三件套和react技术栈",["$","br",null,{}],"也正在学习很感兴趣的rust语言",["$","br",null,{}],"兴趣爱好包括日本动漫、钢琴等,现在不怎么打游戏了",["$","br",null,{}],"以下是我的联系方式",["$","br",null,{}],"GitHub:https://github.com/YuumaKobayashi",["$","br",null,{}],"谷歌邮箱:aiaivn915@gmail.com",["$","br",null,{}],"浙大CC98论坛:https://www.cc98.org/user/id/762978"]}]]}],["$","footer",null,{"className":"border-t border-white/15 py-8 text-center text-sm text-zinc-400","children":[["$","$Lc",null,{"href":"/","className":"text-pink-300 hover:text-pink-200","children":"← Back to Home"}],"$Ld"]}]]}]]}],["$Le"],"$Lf"]}],"p":"$@10","v":null,"s":"$6"}}]]
+7:[["children",{"s":"about","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@8","v":"$9","s":"$6"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3rtpqhf5_hdaq.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3qfy96eoyh-ek.js","async":true}]],["$","html",null,{"lang":"zh-CN","className":"Ur3q_a_variable iaM1Ya_variable h-full antialiased","children":["$","body",null,{"className":"min-h-full flex flex-col","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"YuumaKobayashi"}],["$","meta","1",{"name":"description","content":"个人项目、技术博客和软件开发实践"}],["$","link","2",{"rel":"icon","href":"/favicon.ico?favicon.3istteok8tqql.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L16","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$6"}},"a":"$@18","u":"$@19","b":"aiD_5ePr4OTUa1jQoHqAp"}
+1a:I[97367,["$2"],"OutletBoundary"]
+d:["$","p",null,{"className":"mt-4","children":"© 2026 MyWebsite"}]
+e:["$","script","script-0",{"src":"/_next/static/chunks/3zt_16xndew4w.js","async":true}]
+f:["$","$L1a",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@1b"}]}]
+6:300
+1b:null
+19:true
+6:C
+18:0
+8:"$undefined"
+5:"$undefined"
+17:"$undefined"
+10:"$undefined"
