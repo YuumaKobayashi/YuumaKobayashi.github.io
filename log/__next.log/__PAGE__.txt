@@ -1,0 +1,29 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/3qfy96eoyh-ek.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+b:"/_next/static/chunks/3zt_16xndew4w.js"
+c:I[22016,["$2","$b"],""]
+d:I[97367,["$2"],"OutletBoundary"]
+e:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[97367,["$2"],"$11"]
+13:"MetadataBoundary"
+14:I[97367,["$2"],"$13"]
+15:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2_sjrg22it--v.css","style"]
+6:X
+9:X
+9:C
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"relative min-h-screen bg-zinc-950 px-6 text-white","children":[["$","div",null,{"className":"pointer-events-none absolute inset-0 z-0 overflow-hidden","children":[["$","video",null,{"autoPlay":true,"muted":true,"loop":true,"playsInline":true,"preload":"metadata","poster":"/wallpapers/log/background-poster.webp","className":"h-full w-full object-cover","aria-hidden":"true","children":["$","source",null,{"src":"/wallpapers/log/background.mp4","type":"video/mp4"}]}],["$","div",null,{"className":"absolute inset-0 bg-black/30"}]]}],["$","div",null,{"className":"relative z-10 mx-auto max-w-5xl px-6","children":[["$","header",null,{"className":"flex flex-wrap items-center justify-between gap-4 border-b border-white/15 py-6","children":[["$","$Lc",null,{"href":"/","className":"text-xl font-bold tracking-tight","children":[["$","span",null,{"className":"text-pink-200 block mb-4","children":"YuumaKobayashi's Website"}],["$","span",null,{"className":"text-pink-200 block","children":"小林悠真のウェブサイト"}]]}],["$","nav",null,{"className":"flex flex-wrap gap-6 text-base text-zinc-300","children":[["$","$Lc",null,{"href":"/","className":"hover:text-pink-300","children":"Home"}],["$","$Lc",null,{"href":"/projects","className":"hover:text-pink-300","children":"Projects"}],["$","$Lc",null,{"href":"/blog","className":"hover:text-pink-300","children":"Blog"}],["$","$Lc",null,{"href":"/about","className":"hover:text-pink-300","children":"About"}],["$","$Lc",null,{"href":"/link","className":"hover:text-pink-300","children":"Link"}],["$","$Lc",null,{"href":"/log","className":"text-pink-300","children":"Log"}]]}]]}],["$","p",null,{"className":"text-zinc-400 text-base","children":[["$","span",null,{"className":"text-pink-500 text-xl","children":"记录本站更新日志"}],["$","br",null,{}],"10/20/2026",["$","br",null,{}],"写下本站第一行代码，确定技术栈",["$","br",null,{}],["$","br",null,{}],["$","br",null,{}],"11/20/2026",["$","br",null,{}],"代码提交到GitHub，域名https://yuumakobayashi.github.io",["$","br",null,{}],["$","br",null,{}],["$","br",null,{}],"11/22/2026",["$","br",null,{}],"修复背景动画播放卡顿的漏洞，修改导航栏页面排序，添加本站更新日志页"]}]]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/3zt_16xndew4w.js","async":true}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$6"}}]]
+7:[["children",{"s":"log","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@8","v":"$9","s":"$6"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2_sjrg22it--v.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3qfy96eoyh-ek.js","async":true}]],["$","html",null,{"lang":"zh-CN","className":"Ur3q_a_variable iaM1Ya_variable h-full antialiased","children":["$","body",null,{"className":"min-h-full flex flex-col","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"YuumaKobayashi"}],["$","meta","1",{"name":"description","content":"个人项目、技术博客和软件开发实践"}],["$","link","2",{"rel":"icon","href":"/favicon.ico?favicon.3istteok8tqql.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L15","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@16","v":null,"s":"$6"}},"a":"$@17","u":"$@18","b":"vLwEMEx4uu4sPx2aeF7fW"}
+f:null
+6:300
+18:true
+6:C
+17:0
+8:"$undefined"
+5:"$undefined"
+16:"$undefined"
+10:"$undefined"
